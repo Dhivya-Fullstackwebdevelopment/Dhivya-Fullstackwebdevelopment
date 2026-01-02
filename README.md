@@ -2,8 +2,9 @@
 🚀 Junior Full Stack Developer
 💡 Passionate about building modern, user-friendly web and mobile applications using the React & JavaScript ecosystem
 
-💫 About Me
-🎯 I’m a Junior React Developer with hands-on experience in building real-time applications using React.js and React Native.
+## 💫 About Me
+
+🎯 I’m a Junior Full Stack Developer with hands-on experience in building real-time applications using React.js and React Native.
 
 💻 I specialize in:
 
